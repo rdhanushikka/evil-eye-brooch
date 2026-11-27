@@ -1,0 +1,11 @@
+# Build plan and acceptance gates
+
+1. **Measure purchased hardware.** Confirm complete Sense stack height, SD exit direction, USB shell protrusion, microphone position, battery pouch/protection/connector and lead lengths. Confirm a positional servo's usable 180° travel without strain, case, output origin, horn and mounting tabs. Update parameters and explicit feature origins in source. FS0307 is a size reference, not a confirmed 180° choice.
+2. **Fit coupon / visor-only trial.** Print coupon, cage, retainer and mandrel. Fit rods, form mesh petals and check lacing stays inside the outer shell envelope. If the mesh cannot form cleanly, resolve this before printing a decorated enclosure.
+3. **Manual integrated mechanics.** Print shell, bridge, backing, eye and manual parts. Insert from rear, assemble support rod and cap. Mark 0/90/180°. Perform at least 50 slow cycles with witness marks. No rub marks, sticking, flexing or loosening are acceptable.
+4. **Unpowered packing mock-up.** Place measured hardware or dimensionally faithful dummy blocks in the exported layout. Add real connectors and representative wire slack. Confirm battery clearance, rear-lid closure, SD/USB service and finger/tool access. Use a nonfunctional battery dummy for fit work.
+5. **Measured servo drive.** Update factory-horn adapter and mount. Measure cap torque, verify power budget and current margin, then run unloaded/loaded slow motions with endpoint limits. Record smoothness/noise before writing recording firmware.
+6. **Appearance and wearable test.** Fit botanical relief only after motion passes. Mask bearings, gaps, acoustic access and antenna window during metallic finish. Test clasp and garment support with a tether before wearing; record assembled mass. The 100 × 66 × ~46 mm chassis may need further reduction or a fabric-mounted backing plate for comfort.
+7. **Audio behavior, later.** Verify microphone path and SD service. Open and settle before recording; stop recording before closing. Backend/transcription remain deferred.
+
+The present files support stages 1–4, with explicit unresolved actuator and detail-fit assumptions. They do not establish powered performance or a finished wearable.

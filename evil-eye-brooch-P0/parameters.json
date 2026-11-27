@@ -1,0 +1,33 @@
+{
+  "eye_r": 21,
+  "aperture_r": 23,
+  "rim_ro": 22,
+  "rim_ri": 19.5,
+  "pivot_y": 25,
+  "shaft_spacing": 18,
+  "crank_r": 8,
+  "open_deg": 150,
+  "pin_hole": 3.3,
+  "housing_xmin": -50,
+  "housing_xmax": 32,
+  "housing_ymin": -29,
+  "housing_ymax": 73,
+  "wall": 2,
+  "back_z": -12,
+  "face_z": 14,
+  "servo_envelope": [
+    23,
+    13,
+    25
+  ],
+  "controller_envelope": [
+    24,
+    22,
+    12
+  ],
+  "battery_envelope": [
+    30,
+    20,
+    6
+  ]
+}

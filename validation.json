@@ -1,0 +1,252 @@
+{
+  "housing": {
+    "watertight": true,
+    "positive_volume": true,
+    "bodies": 1,
+    "bounds_mm": [
+      [
+        -50.0,
+        -29.0,
+        -12.0
+      ],
+      [
+        32.0,
+        73.0,
+        14.0
+      ]
+    ],
+    "extents_mm": [
+      82.0,
+      102.0,
+      26.0
+    ]
+  },
+  "front_bezel": {
+    "watertight": true,
+    "positive_volume": true,
+    "bodies": 1,
+    "bounds_mm": [
+      [
+        -50.0,
+        -29.0,
+        14.0
+      ],
+      [
+        32.0,
+        73.0,
+        16.0
+      ]
+    ],
+    "extents_mm": [
+      82.0,
+      102.0,
+      2.0
+    ]
+  },
+  "eye_insert": {
+    "watertight": true,
+    "positive_volume": true,
+    "bodies": 1,
+    "bounds_mm": [
+      [
+        -21.0,
+        -20.998682022094727,
+        -1.0
+      ],
+      [
+        21.0,
+        21.0,
+        2.0
+      ]
+    ],
+    "extents_mm": [
+      42.0,
+      41.99868202209473,
+      3.0
+    ]
+  },
+  "mesh_rim": {
+    "watertight": true,
+    "positive_volume": true,
+    "bodies": 1,
+    "bounds_mm": [
+      [
+        -21.99808692932129,
+        -21.990175247192383,
+        4.199999809265137
+      ],
+      [
+        21.99808692932129,
+        30.069637298583984,
+        8.0
+      ]
+    ],
+    "extents_mm": [
+      43.99617385864258,
+      52.05981254577637,
+      3.8000001907348633
+    ]
+  },
+  "mesh_retainer": {
+    "watertight": true,
+    "positive_volume": true,
+    "bodies": 1,
+    "bounds_mm": [
+      [
+        -21.998519897460938,
+        -22.0,
+        5.650000095367432
+      ],
+      [
+        21.998519897460938,
+        21.774999618530273,
+        6.650000095367432
+      ]
+    ],
+    "extents_mm": [
+      43.997039794921875,
+      43.77499961853027,
+      1.0
+    ]
+  },
+  "input_crank": {
+    "watertight": true,
+    "positive_volume": true,
+    "bodies": 1,
+    "bounds_mm": [
+      [
+        7.272642612457275,
+        20.000505447387695,
+        6.0
+      ],
+      [
+        21.0,
+        30.06953239440918,
+        8.0
+      ]
+    ],
+    "extents_mm": [
+      13.727357387542725,
+      10.069026947021484,
+      2.0
+    ]
+  },
+  "coupler": {
+    "watertight": true,
+    "positive_volume": true,
+    "bodies": 1,
+    "bounds_mm": [
+      [
+        -10.726089477539062,
+        24.070552825927734,
+        8.5
+      ],
+      [
+        13.271275520324707,
+        30.070552825927734,
+        10.5
+      ]
+    ],
+    "extents_mm": [
+      23.99736499786377,
+      6.0,
+      2.0
+    ]
+  },
+  "pivot_spacer": {
+    "watertight": true,
+    "positive_volume": true,
+    "bodies": 1,
+    "bounds_mm": [
+      [
+        -2.69879150390625,
+        -2.699697971343994,
+        0.0
+      ],
+      [
+        2.700000047683716,
+        2.699697971343994,
+        2.0
+      ]
+    ],
+    "extents_mm": [
+      5.398791551589966,
+      5.399395942687988,
+      2.0
+    ]
+  },
+  "clearance_coupon": {
+    "watertight": true,
+    "positive_volume": true,
+    "bodies": 1,
+    "bounds_mm": [
+      [
+        -20.0,
+        -7.5,
+        0.0
+      ],
+      [
+        20.0,
+        16.5,
+        3.0
+      ]
+    ],
+    "extents_mm": [
+      40.0,
+      24.0,
+      3.0
+    ]
+  },
+  "test_tongue": {
+    "watertight": true,
+    "positive_volume": true,
+    "bodies": 1,
+    "bounds_mm": [
+      [
+        -1.5,
+        -9.0,
+        0.0
+      ],
+      [
+        1.5,
+        9.0,
+        3.0
+      ]
+    ],
+    "extents_mm": [
+      3.0,
+      18.0,
+      3.0
+    ]
+  },
+  "motion": {
+    "sample_step_degrees": 1,
+    "range_degrees": [
+      0,
+      150
+    ],
+    "collisions": [],
+    "rim_retainer_overlap_mm3": 0,
+    "open_cover_aperture_overlap_mm3": 0,
+    "open_projected_gap_mm": 3.2962913144534127,
+    "eye_to_rim_min_z_gap_mm": 2.2,
+    "sweep_xy_bounds_mm": [
+      [
+        -47.0,
+        3.9999999999999996,
+        -22.000000000000004,
+        30.07055236082017
+      ],
+      [
+        -22.0,
+        22.000000000000004,
+        21.000000000000004,
+        68.65063509461098
+      ]
+    ],
+    "mesh_assumed_thickness_mm": 0.25,
+    "link_plane_gap_mm": 0.5,
+    "eye_housing_overlap_mm3": 0,
+    "note": "Exact B-rep intersections at discrete poses; no fastener, mesh sag, flex or physical testing."
+  }
+}

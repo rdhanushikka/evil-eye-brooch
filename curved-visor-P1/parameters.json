@@ -1,0 +1,39 @@
+{
+  "width": 100.0,
+  "height": 66.0,
+  "back_z": -34.0,
+  "split_z": -32.0,
+  "front_base_z": 7.0,
+  "front_top_z": 9.0,
+  "wall": 2.0,
+  "eye_radius": 13.0,
+  "eye_apex": 3.0,
+  "pivot_z": -6.5,
+  "mesh_radius": 17.95,
+  "visor_inner": 16.9,
+  "visor_outer": 17.8,
+  "retainer_inner": 18.1,
+  "retainer_outer": 18.8,
+  "cap_degrees": 65.0,
+  "cavity_radius": 20.0,
+  "aperture_radius": 14.8,
+  "open_degrees": 180,
+  "servo_case": [
+    17.3,
+    8.3,
+    20.0
+  ],
+  "controller": [
+    21.0,
+    17.8,
+    15.0
+  ],
+  "battery": [
+    36.0,
+    29.0,
+    4.75
+  ],
+  "servo_travel_required": 180,
+  "shaft_diameter": 2.0,
+  "bearing_hole": 2.3
+}

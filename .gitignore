@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Finder duplicate copies of curved-visor-P1
+curved-visor-P1 2/
+curved-visor-P1 3/
